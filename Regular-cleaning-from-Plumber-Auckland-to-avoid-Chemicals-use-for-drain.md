@@ -12,7 +12,7 @@ Chemicals drain cleaners can be harmful to your health. They are dangerous to yo
 
 Plumber Auckland cleaners can also hide bigger problems of drain cleaners with your plumbing system. Your blocked pipe can be just an indication. Drains blocks because of improper disposal of grease or hairy materials in your garbage disposal. It could be something of a large nature like a backed-up sewer line, a broken pipe or a block lodged deep min your drain. 
 
-**Here are some reasons why you should not use chemicals drain cleaners **
+**Here are some reasons why you should not use chemicals drain cleaners**
 
 * Keep drain clean chemicals away from children and pets. 
 * Wear rubber gloves for your own safety.
