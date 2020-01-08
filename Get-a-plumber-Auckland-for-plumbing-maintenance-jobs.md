@@ -9,14 +9,14 @@ Regular plumbing maintenance from [Plumber Auckland](https://mcbplumbing.co.nz/l
 
 **Common Plumbing Maintenance Jobs**
 
-•	Leaking valves
-•	Dripping taps
-•	Overflowing toilets and valves
-•	Leaking or blocked toilets
-•	Roof leakage
-•	Broken spouting and downpipes
-•	Leaking or dripping showers
-•	Loose kitchen taps and sink mixers
+* Leaking valves
+* Dripping taps
+* Overflowing toilets and valves
+* Leaking or blocked toilets
+* Roof leakage
+* Broken spouting and downpipes
+* Leaking or dripping showers
+* Loose kitchen taps and sink mixers
 
 **Save money For Plumbing Maintenance Jobs**
 
